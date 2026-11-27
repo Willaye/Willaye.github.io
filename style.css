@@ -29,7 +29,7 @@ main { max-width: 580px; margin: 0 auto; padding: clamp(40px, 8vw, 80px) 18px 40
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 16px 20px; }
 
 .head { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; }
-.avatar { width: 128px; height: 128px; border-radius: 50%; object-fit: cover; object-position: top; border: 2px solid var(--a1); margin-bottom: 10px; }
+.avatar { width: 128px; height: 128px; border-radius: 50%; object-fit: cover; object-position: top; border: 2px solid var(--a1); margin-bottom: 10px; background: var(--panel); }
 h1 { margin: 0; font: 800 clamp(32px, 8vw, 44px)/1 "Archivo", system-ui, sans-serif; font-stretch: 112%; letter-spacing: -.03em; }
 .role { margin: 6px 0 0; color: var(--dim); }
 .role em { font-family: "Instrument Serif", Georgia, serif; font-size: 1.15em; color: var(--a1); }

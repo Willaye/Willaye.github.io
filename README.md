@@ -4,7 +4,7 @@ A standalone one-page portfolio (photo, social accounts, about, skills, projects
 It is separate from the main website and has its own URL. It has no email or
 WhatsApp on it, so it is safe to link from Upwork.
 
-Files: `index.html`, `style.css`, `willaye.jpg`. No build step.
+Files: `index.html`, `style.css`, `willaye.webp`. No build step.
 
 ## Preview locally
 
